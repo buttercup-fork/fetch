@@ -16,10 +16,10 @@ _This library was designed to be used primarily within Buttercup and its support
 
 ## Installation
 
-Install this library; it has no dependencies, on any platform. This fork isn't on npm (the npm package is upstream's 0.2.1, which uses `node-fetch`), so install it from git:
+Install this library; it has no dependencies, on any platform. The fork is published on npm as `@buttercup-fork/fetch` (`@buttercup/fetch` on npm is upstream's 0.2.1, which uses `node-fetch`):
 
 ```shell
-npm install github:buttercup-fork/fetch --save
+npm install @buttercup-fork/fetch --save
 ```
 
 `fetch` looks up the global `fetch` on each call, so a polyfill or test stub installed after import is still used.
@@ -34,7 +34,7 @@ import {
     Headers,
     Request,
     Response
-} from "@buttercup/fetch";
+} from "@buttercup-fork/fetch";
 
 // ...
 
