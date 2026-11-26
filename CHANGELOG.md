@@ -1,11 +1,14 @@
 # Fetch changelog
 
-## Unreleased (CodeKunde fork)
+## v0.4.0
+_2026-11-26_ (CodeKunde fork)
 
- * Requires NodeJS 22+ (18 and 20 are end of life); CI covers 22 and 24
+ * **Breaking:** requires NodeJS 22+ (18 and 20 are end of life); CI covers 22 and 24
+ * **New package name:** `@buttercup-fork/fetch` (import from it instead of `@buttercup/fetch`)
  * Readme badge served from the repo instead of a dead CDN link
  * CI runs on branch pushes only, not tags
  * Repository, install command and test badge point to `github.com/buttercup-fork/fetch`
+ * Published on npm as `@buttercup-fork/fetch`, staged from GitHub Actions through trusted publishing with provenance (`publish.yml`, started by hand); the package name `@buttercup/fetch` stays upstream's
 
 ## v0.3.0
 _2026-09-26_ (CodeKunde fork)

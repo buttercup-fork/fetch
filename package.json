@@ -1,6 +1,6 @@
 {
-  "name": "@buttercup/fetch",
-  "version": "0.3.0",
+  "name": "@buttercup-fork/fetch",
+  "version": "0.4.0",
   "description": "Fetch adapter for cross-platform use.",
   "type": "module",
   "exports": {
@@ -30,5 +30,8 @@
     "request"
   ],
   "author": "Perry Mitchell <perry@perrymitchell.net>",
-  "license": "MIT"
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
 }
